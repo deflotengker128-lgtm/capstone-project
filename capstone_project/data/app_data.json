@@ -1,0 +1,82 @@
+{
+    "students": [
+        {
+            "name": "Andi",
+            "nim": "123456",
+            "gpa": 3.5
+        }
+    ],
+    "lecturers": [
+        {
+            "name": "Budi",
+            "lecturer_id": "D001",
+            "specialization": "Pemrograman"
+        },
+        {
+            "name": "Budi",
+            "lecturer_id": "D001",
+            "specialization": "Pemrograman"
+        },
+        {
+            "name": "Budi",
+            "lecturer_id": "D001",
+            "specialization": "Pemrograman"
+        },
+        {
+            "name": "Budi",
+            "lecturer_id": "D001",
+            "specialization": "Pemrograman"
+        }
+    ],
+    "courses": [
+        {
+            "course_id": "MK001",
+            "name": "Dasar Pemrograman",
+            "credits": 3,
+            "modules": [
+                {
+                    "module_name": "Pengenalan Python",
+                    "description": "Dasar-dasar pemrograman python"
+                },
+                {
+                    "module_name": "Pengenalan Python",
+                    "description": "Dasar-dasar pemrograman python"
+                },
+                {
+                    "module_name": "Pengenalan Python",
+                    "description": "Dasar-dasar Pemrograman Python"
+                },
+                {
+                    "module_name": "Pengenalan Python",
+                    "description": "Dasar-dasar python"
+                }
+            ]
+        },
+        {
+            "course_id": "MK001",
+            "name": "Dasar Pemrograman",
+            "credits": 3,
+            "modules": []
+        },
+        {
+            "course_id": "MK001",
+            "name": "Dasar Pemrograman",
+            "credits": 3,
+            "modules": []
+        },
+        {
+            "course_id": "MK001",
+            "name": "Dasar Pemrograman",
+            "credits": 3,
+            "modules": []
+        }
+    ],
+    "enrollments": [
+        {
+            "nim": "123456",
+            "course_id": "MK001",
+            "lecturer_id": "D001",
+            "score": 3.75
+        }
+    ]
+}
